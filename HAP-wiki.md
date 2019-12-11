@@ -1,6 +1,6 @@
 How I have published HAP 1.24:
 
-1. Call release script from ReleaseTools with `--no-push` option.
+1. Call release script from ReleaseTools with `--no-push` option (on my machine it has a symlink called `gap-package-release` - your setup may vary)
 
 ```
 $ gap-package-release --no-push
@@ -48,6 +48,8 @@ From github.com:gap-packages/hap
 Already up-to-date.
 cp: /Users/alexk/GITREPS/pkg/hap/tmp/hap-1.24/doc/*.css: No such file or directory
 ```
+This published the release, but then terminates with an error while trying to update `gh-pages`, because the manual does not have `.css` file (as well as `.js`). That should be fixed. For now, we will fix this manually - anyway we need a manual step because `www` is not a part of a standard setup, so it's not handled automatically, as well as `doc/tutorial`.
+
 2. Fixing `gh-pages`:
 
 ```
@@ -61,4 +63,8 @@ gap update.g
 git commit -a -m "Update website for HAP 1.24"
 git push
 ```
+Note that `doc/tutorial` has `.css` but not `.js` files. This should also be fixed. After that the procedure to update gh-pages will be simplified.
+
+
+
 
