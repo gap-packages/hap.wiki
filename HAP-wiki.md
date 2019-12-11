@@ -57,6 +57,7 @@ cp -f ../doc/*.{html,txt} doc/
 mkdir doc/tutorial
 cp -f ../doc/tutorial/*.{css,html,txt} doc/tutorial/
 cp -f -r ../www .
+gap update.g
 git commit -a -m "Update website for HAP 1.24"
 git push
 ```
