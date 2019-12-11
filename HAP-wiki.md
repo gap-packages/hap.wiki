@@ -48,5 +48,16 @@ From github.com:gap-packages/hap
 Already up-to-date.
 cp: /Users/alexk/GITREPS/pkg/hap/tmp/hap-1.24/doc/*.css: No such file or directory
 ```
+2. Fixing `gh-pages`:
 
+```
+cd gh-pages
+cp -f ../PackageInfo.g ../README* .
+cp -f ../doc/*.{html,txt} doc/
+mkdir doc/tutorial
+cp -f ../doc/tutorial/*.{css,html,txt} doc/tutorial/
+cp -f -r ../www .
+git commit -a -m "Update website for HAP 1.24"
+git push
+```
 
