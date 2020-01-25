@@ -56,7 +56,6 @@ This published the release, but then terminates with an error while trying to up
 cd gh-pages
 cp -f ../PackageInfo.g ../README* .
 cp -f ../doc/*.{html,txt} doc/
-mkdir doc/tutorial
 cp -f ../doc/tutorial/*.{css,html,txt} doc/tutorial/
 cp -f -r ../www .
 gap update.g
